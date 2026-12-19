@@ -14,4 +14,19 @@ agent-sandbox は、Apple の [`container`](https://github.com/apple/container) 
 
 ## 開発
 
-- [設計判断の記録（ADR）](docs/adr/)
+### フォルダ構成
+
+```text
+.
+├── docs/                 ドキュメント
+│   ├── adr/              設計判断の記録（ADR）
+│   ├── architecture/     システムの全体構成
+│   ├── design/           各機能の設計
+│   └── requirements/     要件定義
+├── features/             （現在は空）
+└── tests/                テスト
+    ├── test.sh           ホスト側のスクリプトを検証
+    └── smoke.sh          Mac でイメージのビルドとコンテナの動作を検証
+```
+
+空のフォルダは Git で管理されないため、クローン直後には存在しません。
