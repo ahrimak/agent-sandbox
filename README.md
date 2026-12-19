@@ -25,8 +25,6 @@ agent-sandbox は、Apple の [`container`](https://github.com/apple/container) 
 │   └── requirements/     要件定義
 ├── features/             （現在は空）
 └── tests/                テスト
-    ├── test.sh           ホスト側のスクリプトを検証
-    └── smoke.sh          Mac でイメージのビルドとコンテナの動作を検証
 ```
 
 空のフォルダは Git で管理されないため、クローン直後には存在しません。
